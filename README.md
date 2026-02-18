@@ -9,8 +9,12 @@ A RAG-based legal document assistant that allows users to upload PDFs and ask qu
 ## Features
 - **User Authentication**: Secure Sign In/Registration with JWT and Session/Local Storage options.
 - **RAG Architecture**: Retrieves relevant context from the document to answer queries accurately.
+- **Source Transparency**: View the exact text chunks used by the AI to generate answers.
+- **Structured Data Extraction**: Automatically extracts metadata (Parties, Dates, Risks, Clauses) into JSON format.
+- **Document Summarization**: One-click summary generation for quick insights.
 - **Gemini Flash Integration**: High-speed, low-latency responses.
-- **Premium UI**: Animated background, glassmorphism design, and real-time feedback.
+- **Premium UI**: Animated background, glassmorphism design, real-time feedback, and responsive layout.
+- **Comprehensive Testing**: Full test suite covering unit, integration, system, and regression scenarios.
 - **Persistent Data**: User-scoped document storage and chat history (Postgres/SQLite).
 - **Security Features**: Password hashing (bcrypt), security questions for reset, and data isolation.
 - **Self-Evaluation**: Automatically grades answers on Helpfulness, Completeness, and Relevance.
